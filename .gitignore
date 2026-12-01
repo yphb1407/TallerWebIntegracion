@@ -1,0 +1,9 @@
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbdist/
+# Sistema
+.DS_Store
+Thumbs.db
